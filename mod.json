@@ -117,7 +117,8 @@
   },
   "host": {
     "any": {
-      "file": "screencast.mjs"
+      "file": "screencast.tar.gz",
+      "run": ["node", "./main.mjs"]
     }
   }
 }
