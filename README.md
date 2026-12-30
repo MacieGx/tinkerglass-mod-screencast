@@ -38,10 +38,9 @@ panel works over a USB link interface in the tinkerglass USB mode or over ADB; `
 needs the USB mode and takes the second link interface when it is free, leaving the first to the
 web app.
 
-The Goggles N3 (firmware 01.00.1500) have no Wi-Fi and no tinkerglass USB mode, so there it is the panel, over
-ADB: not `tg run screencast`, and nothing under "Over the network". What the default source shows there depends
-on **Camera View Recording** in DJI's settings: on, the whole screen with the OSD; off, the drone's picture
-alone (seen on 01.00.0900).
+The Goggles N3 (firmware 01.00.1500) have no Wi-Fi, so nothing under "Over the network" applies to them. What
+the default source shows there depends on **Camera View Recording** in DJI's settings: on, the whole screen with
+the OSD; off, the drone's picture alone, so without a drone there is no picture ("no frame within 4 s").
 
 On the goggles, More → tinkerglass → Mods → Screen Cast
 opens its page; OK on its **Screen Cast** switch starts the bridge too: a PC then has 30 s to connect.
